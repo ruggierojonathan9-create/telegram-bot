@@ -12,7 +12,7 @@ GROUP_ID = -1001234567890  # Remplace par l'ID de ton groupe
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(
-        "👋 Bienvenue ! Utilise /menu pour voir les commandes."
+        "Welcome to Zexterbot"
     )
 
 async def menu(update: Update, context: ContextTypes.DEFAULT_TYPE):

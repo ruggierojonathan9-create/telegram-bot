@@ -8,7 +8,7 @@ from telegram.ext import (
 )
 
 TOKEN = "7824263972:AAHUmn5a1bkCn7BFL9U2-KwXjuKmk1YCZx4"
-GROUP_ID = -1001234567890  # Remplace par l'ID de ton groupe
+GROUP_ID ="-1001234567890" 
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(

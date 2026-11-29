@@ -23,7 +23,7 @@ async def menu(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 async def transfer(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await context.bot.send_message(
-        chat_id=GROUP_ID,
+        chat_id="-1005615249492"
         text=update.message.text
     )
     await update.message.reply_text("✅ Message transféré.")
